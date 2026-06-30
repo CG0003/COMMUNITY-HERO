@@ -1,0 +1,6 @@
+{
+  "name": "Community Hero",
+  "description": "A modern, AI-powered hyperlocal problem solver allowing citizens to report, verify, track, and solve neighborhood issues together.",
+  "requestFramePermissions": ["geolocation", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

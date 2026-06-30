@@ -1,0 +1,278 @@
+[
+  {
+    "id": "issue-1",
+    "title": "Deep Double Pothole on Main Street",
+    "description": "Two major potholes are located right next to each other on the southbound lane of Main Street near the 5th Avenue crossing. Cars are swerving into the opposite lane to avoid them, creating a dangerous hazard.",
+    "category": "Road Damage",
+    "severity": "High",
+    "status": "Verified",
+    "latitude": 37.7749,
+    "longitude": -122.4194,
+    "address": "500 Main St, San Francisco, CA 94105",
+    "imageUrl": "https://images.unsplash.com/photo-1515162305285-0293e4767cc2?auto=format&fit=crop&w=600&q=80",
+    "reporterName": "Marcus Vance",
+    "reporterReputation": 120,
+    "createdAt": "2026-06-27T04:20:47.803Z",
+    "upvotes": 42,
+    "downvotes": 1,
+    "verifications": [
+      {
+        "userId": "user-2",
+        "userName": "Elena Rostova",
+        "type": "confirm",
+        "comment": "Confirmed. Almost hit it yesterday evening. It's filled with rainwater right now, making it invisible at night.",
+        "timestamp": "2026-06-28T04:20:47.804Z"
+      },
+      {
+        "userId": "user-3",
+        "userName": "David Kim",
+        "type": "confirm",
+        "comment": "Very deep! I placed a temporary traffic cone near it, but it was blown over. Needs urgent patching.",
+        "timestamp": "2026-06-29T04:20:47.804Z"
+      }
+    ],
+    "timeline": [
+      {
+        "status": "Pending",
+        "note": "Issue submitted by citizen Marcus Vance",
+        "timestamp": "2026-06-27T04:20:47.804Z"
+      },
+      {
+        "status": "Under Review",
+        "note": "AI duplicate analysis passed. Categorized as Road Damage.",
+        "timestamp": "2026-06-27T04:20:47.804Z"
+      },
+      {
+        "status": "Verified",
+        "note": "Verified by 2 trusted neighborhood heroes.",
+        "timestamp": "2026-06-28T04:20:47.804Z"
+      }
+    ],
+    "assignedDepartment": "Road Maintenance Department",
+    "estimatedRepairTime": "3 days",
+    "priority": "High",
+    "temporarySafetyMeasures": [
+      "Place caution signs",
+      "Avoid high speed southbound"
+    ],
+    "aiSummary": "Multiple interconnected potholes on southbound Main St posing an immediate collision risk due to swerving vehicles.",
+    "isFake": false,
+    "escalationRisk": "High (Potential car suspension failures and head-on collision risks from swerves)",
+    "comments": [
+      {
+        "id": "c-1",
+        "userName": "Sarah Jenkins",
+        "comment": "The city council needs to act fast! This road was paved just last summer.",
+        "timestamp": "2026-06-28T04:20:47.804Z"
+      }
+    ]
+  },
+  {
+    "id": "issue-2",
+    "title": "Overflowing Garbage bins attracting stray animals",
+    "description": "The communal garbage bins behind the Central Park entrance are completely full. Bags of garbage are piled up on the sidewalk, smelling bad and attracting raccoons and stray cats.",
+    "category": "Garbage Overflow",
+    "severity": "Medium",
+    "status": "In Progress",
+    "latitude": 37.7801,
+    "longitude": -122.4121,
+    "address": "Central Park East Entrance, San Francisco, CA 94102",
+    "imageUrl": "https://images.unsplash.com/photo-1611284446314-60a58ac0deb9?auto=format&fit=crop&w=600&q=80",
+    "reporterName": "Elena Rostova",
+    "reporterReputation": 85,
+    "createdAt": "2026-06-29T04:20:47.804Z",
+    "upvotes": 18,
+    "downvotes": 0,
+    "verifications": [],
+    "timeline": [
+      {
+        "status": "Pending",
+        "note": "Reported by Elena Rostova",
+        "timestamp": "2026-06-29T04:20:47.804Z"
+      },
+      {
+        "status": "Assigned",
+        "note": "Assigned to Waste Management Team B",
+        "timestamp": "2026-06-29T10:20:47.804Z"
+      },
+      {
+        "status": "In Progress",
+        "note": "Cleanup truck scheduled for today's evening route",
+        "timestamp": "2026-06-29T20:20:47.804Z"
+      }
+    ],
+    "assignedDepartment": "Waste Management Department",
+    "estimatedRepairTime": "12 hours",
+    "priority": "Medium",
+    "temporarySafetyMeasures": [
+      "Do not add more trash bags",
+      "Keep children away from stray animal clusters"
+    ],
+    "aiSummary": "Blocked access and unsanitary conditions due to overflowing public waste containers at Central Park East entrance.",
+    "isFake": false,
+    "escalationRisk": "Medium (Pest infestation, odors, and environmental hazards)",
+    "comments": []
+  },
+  {
+    "id": "issue-3",
+    "title": "Major Water Line Leak on Oak Boulevard",
+    "description": "Water is continuously gushing out from under the pavement on Oak Blvd near the park entrance. It has started to flood the pedestrian pathway and is wasting thousands of gallons of clean water.",
+    "category": "Water Leakage",
+    "severity": "High",
+    "status": "Assigned",
+    "latitude": 37.7682,
+    "longitude": -122.4285,
+    "address": "1200 Oak Blvd, San Francisco, CA 94117",
+    "imageUrl": "https://images.unsplash.com/photo-1558981403-c5f9899a28bc?auto=format&fit=crop&w=600&q=80",
+    "reporterName": "Raymond Sterling",
+    "reporterReputation": 210,
+    "createdAt": "2026-06-29T16:20:47.804Z",
+    "upvotes": 35,
+    "downvotes": 3,
+    "verifications": [
+      {
+        "userId": "user-1",
+        "userName": "Marcus Vance",
+        "type": "confirm",
+        "comment": "Water is flowing heavily. The sidewalk is completely submerged.",
+        "timestamp": "2026-06-29T18:20:47.804Z"
+      },
+      {
+        "userId": "user-kr3r71t",
+        "userName": "ASDF",
+        "type": "reject",
+        "comment": "FVFRFFVRRV",
+        "timestamp": "2026-06-30T08:28:55.114Z"
+      }
+    ],
+    "timeline": [
+      {
+        "status": "Pending",
+        "note": "Reported by Raymond Sterling",
+        "timestamp": "2026-06-29T16:20:47.804Z"
+      },
+      {
+        "status": "Under Review",
+        "note": "AI categorized water main burst with high priority.",
+        "timestamp": "2026-06-29T16:20:47.804Z"
+      },
+      {
+        "status": "Assigned",
+        "note": "Assigned to Water Board Emergency Crew",
+        "timestamp": "2026-06-29T17:20:47.804Z"
+      }
+    ],
+    "assignedDepartment": "Water & Sewerage Department",
+    "estimatedRepairTime": "1 day",
+    "priority": "Urgent",
+    "temporarySafetyMeasures": [
+      "Avoid stepping in deep puddles",
+      "Pedestrians should take alternate routes"
+    ],
+    "aiSummary": "Subsurface water pipe rupture causing flooding of pedestrian walkways and massive clean water wastage.",
+    "isFake": false,
+    "escalationRisk": "High (Subsurface erosion could lead to a sinkhole)",
+    "comments": []
+  },
+  {
+    "id": "issue-4",
+    "title": "Completely Broken Streetlight at Dark Crossroad",
+    "description": "The street light at the corner of Pine St and 14th St is completely blacked out. The intersection is extremely dark at night, making it very dangerous for women, elders, and kids walking home.",
+    "category": "Streetlight",
+    "severity": "Medium",
+    "status": "Pending",
+    "latitude": 37.7854,
+    "longitude": -122.4009,
+    "address": "Pine St & 14th St, San Francisco, CA 94103",
+    "imageUrl": "https://images.unsplash.com/photo-1509114397022-ed747cca3f65?auto=format&fit=crop&w=600&q=80",
+    "reporterName": "Linus Tech",
+    "reporterReputation": 15,
+    "createdAt": "2026-06-29T22:20:47.804Z",
+    "upvotes": 9,
+    "downvotes": 0,
+    "verifications": [],
+    "timeline": [
+      {
+        "status": "Pending",
+        "note": "Reported by Linus Tech",
+        "timestamp": "2026-06-29T22:20:47.804Z"
+      }
+    ],
+    "assignedDepartment": "Electrical Grid Department",
+    "estimatedRepairTime": "2 days",
+    "priority": "Medium",
+    "temporarySafetyMeasures": [
+      "Use smartphone flashlight",
+      "Avoid walking alone in the dark corner"
+    ],
+    "aiSummary": "Damaged lighting fixture leading to zero visibility on a key intersection walkway.",
+    "isFake": false,
+    "escalationRisk": "Medium (Increased vulnerability to crime or tripping injuries)",
+    "comments": []
+  },
+  {
+    "id": "issue-5",
+    "title": "Fallen Tree Branch Blocking Sidewalk and Bike Lane",
+    "description": "A huge branch has broken off the old oak tree and is blocking the bicycle lane and half of the sidewalk. Cyclists are forced to ride onto the active car lane.",
+    "category": "Public Infrastructure",
+    "severity": "Low",
+    "status": "Resolved",
+    "latitude": 37.7712,
+    "longitude": -122.4354,
+    "address": "1850 Fell St, San Francisco, CA 94117",
+    "imageUrl": "https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=600&q=80",
+    "reporterName": "David Kim",
+    "reporterReputation": 150,
+    "createdAt": "2026-06-25T04:20:47.804Z",
+    "upvotes": 15,
+    "downvotes": 0,
+    "verifications": [
+      {
+        "userId": "user-1",
+        "userName": "Marcus Vance",
+        "type": "confirm",
+        "comment": "Confirmed, it completely cuts off the bike lane.",
+        "timestamp": "2026-06-26T04:20:47.804Z"
+      }
+    ],
+    "timeline": [
+      {
+        "status": "Pending",
+        "note": "Reported by David Kim",
+        "timestamp": "2026-06-25T04:20:47.804Z"
+      },
+      {
+        "status": "Assigned",
+        "note": "Assigned to City Forestry & Park Services",
+        "timestamp": "2026-06-26T04:20:47.804Z"
+      },
+      {
+        "status": "In Progress",
+        "note": "Crew has arrived on site to slice and clear the branch",
+        "timestamp": "2026-06-27T04:20:47.804Z"
+      },
+      {
+        "status": "Resolved",
+        "note": "Branch chopped, cleared and recycled. Sidewalk is 100% open.",
+        "timestamp": "2026-06-27T04:20:47.804Z"
+      }
+    ],
+    "assignedDepartment": "Parks & Recreation Department",
+    "estimatedRepairTime": "Completed",
+    "priority": "Low",
+    "temporarySafetyMeasures": [
+      "Ride carefully, signal early before merging with traffic"
+    ],
+    "aiSummary": "Woody debris blockage across a designated cycle route on Fell St.",
+    "isFake": false,
+    "escalationRisk": "Low (Bicycle lane encroachment)",
+    "comments": [
+      {
+        "id": "c-2",
+        "userName": "Marcus Vance",
+        "comment": "Awesome quick work! Cleared beautifully.",
+        "timestamp": "2026-06-27T04:20:47.804Z"
+      }
+    ]
+  }
+]
